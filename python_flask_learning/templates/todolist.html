@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        todolist
+    </head>
+    <body>
+        <h1>my todo list<h1>
+        {% if todolist %}
+        <ul>
+            {%for item in todolist%}
+            <li>{{item}}</li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <p>No todo yet </p>
+        {%endif%}
+    </body>
+    
+</html>
